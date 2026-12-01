@@ -2,7 +2,7 @@
 # docker build -f gewerber_backend_server/Dockerfile .
 
 # Build stage
-FROM dart:3.14.0 AS build
+FROM dart:3.14.1 AS build
 ENV PATH="/root/.pub-cache/bin:$PATH"
 
 # git is needed to fetch the commercial module packages during `dart pub get`.
